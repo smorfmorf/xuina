@@ -4,10 +4,9 @@
 
 СКР СКР СКР 
 
+<a href="https://duckgo.io" title="medium_1"><img src="https://cdn.duckgo.io/images/logos/banners/medium_1.png" alt="medium_1" /></a>
 
 
 
-
-<a href="https://duckgo.io" title="big-dark-1"><img src="https://cdn.duckgo.io/images/logos/banners/big-dark-1.png" alt="big-dark-1" /></a>
   </div>
 </template>
