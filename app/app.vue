@@ -2,6 +2,9 @@
   <div>
     <NuxtRouteAnnouncer />
 
-    <a href="https://freekassa.net" title="big-dark-1"><img src="https://cdn.freekassa.net/images/logos/banners/f/big-dark-1.png" alt="big-dark-1" /></a>
+СКР СКР СКР 
+
+<a href="https://freekassa.net" title="medium_1"><img src="https://cdn.freekassa.net/images/logos/banners/f/medium_1.png" alt="medium_1" /></a>
+
   </div>
 </template>
